@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /radar.html
+Sitemap: https://hoony8355.github.io/nbre-booking/sitemap.xml
